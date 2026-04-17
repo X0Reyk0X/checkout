@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+.container{
+    width: 600px;
+    margin: 0 auto;
+}
+.checkout{
+    padding: 20px 0;
+}
+
+.checkout form{
+    background: #8fb339;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+   
+    gap: 25px;
+    border-radius: 10px;
+    
+}
+.checkout form .step{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.checkout form .step .title{
+    color: #2e3b0f;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.checkout form .step .form-content{
+display: flex;
+align-items: center;
+background: #a8c45a;
+    padding: 10px;
+  border-radius: 6px;
+  gap: 15px;
+  border: 2px solid #d5e7a2;
+}
+.checkout form .step .form-content .checkout-label{
+    width: 100px;
+}
+
+.checkout form .step .form-content .checkout-input{
+    width: 370px;
+    border: none;
+    border-radius: 3px;
+    outline: none;
+    padding: 5px 10px;
+}
+
+.checkout form .step .form-content .checkout-textarea{
+  width: 370px;
+  height: 80px;
+  resize: none;
+  border: none;
+  border-radius: 3px;
+  outline: none;
+}
+
+.checkout form .step .form-content-textarea{
+    align-items: start;
+}
+
+.checkout form .step .form-content-textarea .checkout-label{
+    margin-top: 3px;
+}
+
+.checkout form .step .form-content .form-cards{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.checkout form .step .form-content .form-cards .checkout-option{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.checkout form .step .form-content .form-cards .checkout-option .checkout-form-input,
+.checkout form .step .form-content .form-cards .checkout-option{
+    cursor: pointer;
+}
+
+.checkout form .step .form-content .form-cards .checkout-option .checkout-card{
+    color: floralwhite;
+    font-size: 17px;
+}
+
+
+.checkout form .checkout-form-btn{
+     width: 150px;
+     padding: 15px;
+     font-size: 20px;
+     background: #2e3b0f;
+     color: #ffffff;
+     border: none;
+     border-radius: 50px;
+     align-self: center;
+}

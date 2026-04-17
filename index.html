@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <main>
+        <section class="checkout">
+            <div class="container">
+                <form>
+
+                <div class="step">
+                    <h2 class="title">Step 1: Your details</h2>
+
+                    <div class="form-content">
+                        <label class="checkout-label">Name</label>
+                        <input class="checkout-input" type="text" placeholder="First and last name">
+                    </div>
+
+                    <div class="form-content">
+                        <label class="checkout-label">Email</label>
+                        <input class="checkout-input" type="email" placeholder="example@domain.com">
+                    </div>
+
+                    <div class="form-content">
+                        <label class="checkout-label">Phone</label>
+                        <input class="checkout-input" type="tel" placeholder="Eg. +447500000000">
+                    </div>
+                    
+                </div>
+                <!-- step -->
+
+                <div class="step">
+                    <h2 class="title">Step 2: Delivery address</h2>
+
+                    <div class="form-content form-content-textarea">
+                        <label class="checkout-label">Adress</label>
+                        <textarea class="checkout-textarea"></textarea>
+                    </div>
+                    
+                    <div class="form-content">
+                        <label class="checkout-label">Post code</label>
+                        <input class="checkout-input" type="text">
+                    </div>
+
+                    <div class="form-content">
+                        <label class="checkout-label">Country</label>
+                        <input class="checkout-input" type="text">
+                    </div>
+                    
+                </div>
+                <!-- step -->
+
+                 <div class="step">
+                    <h2 class="title">Step 3:Card details</h2>
+
+                    <div class="form-content">
+                        <label class="checkout-label">Card type</label>
+                        <div class="form-cards">
+                        <label class="checkout-option">
+                             <input class="checkout-form-input" type="radio" name="card">
+                              <i class="fa-brands fa-cc-visa checkout-card"></i>
+                        </label>
+                         <label class="checkout-option">
+                             <input class="checkout-form-input" type="radio" name="card">
+                              <i class="fa-brands fa-cc-mastercard checkout-card"></i>
+                        </label>
+                      </div>
+                    </div>
+
+                    <div class="form-content">
+                        <label class="checkout-label">Card number</label>
+                        <input class="checkout-input" type="text">
+                    </div>
+
+                    <div class="form-content">
+                        <label class="checkout-label">Security code</label>
+                        <input class="checkout-input" type="password">
+                    </div>
+
+                    <div class="form-content">
+                        <label class="checkout-label">Name on card</label>
+                        <input class="checkout-input" type="text" placeholder="Exact name on the card">
+                    </div>
+                    
+                </div>
+                <!-- step -->
+
+                    <button class="checkout-form-btn" type="submit">BUY IT!</button>
+                </form>
+                <!-- form -->
+            </div>
+            <!-- container -->
+        </section>
+        <!-- section -->
+    </main>
+    <!-- main -->
+</body>
+</html>
